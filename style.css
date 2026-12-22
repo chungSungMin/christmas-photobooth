@@ -130,11 +130,13 @@ button:disabled { cursor: default; }
 }
 .logo .ko {
   display: block;
-  margin-top: 2px;
-  font-family: var(--font-serif);
-  font-size: 17px;
-  letter-spacing: .1em;
-  color: var(--cream-dim);
+  margin-top: 8px;
+  font-family: "Jua", var(--font-ui);
+  font-size: clamp(25px, 7.6vw, 32px);
+  line-height: 1.25;
+  letter-spacing: .03em;
+  color: var(--cream);
+  text-shadow: 0 3px 12px rgba(0, 0, 0, .3);
 }
 .samples { position: relative; width: 236px; height: 270px; margin: 28px 0 32px; }
 .samples canvas {
