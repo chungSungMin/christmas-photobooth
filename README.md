@@ -2,7 +2,7 @@
 
 설치 없이 링크로 들어와 크리스마스 네컷 사진을 찍고 저장하는 모바일 웹 포토부스입니다.
 
-**바로 가기: https://min-max0315.github.io/christmas-photobooth/**
+**바로 가기: https://chungsungmin.github.io/christmas-photobooth/**
 
 - 4컷 스트립 · 2×2 · 1컷, 필터 5종, 사진 위 장식(전구·눈·홀리), 프레임 5종, 문구 넣기
 - 카메라가 안 되는 브라우저에서는 앨범 사진으로도 만들 수 있습니다
